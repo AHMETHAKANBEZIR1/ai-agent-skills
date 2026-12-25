@@ -36,8 +36,8 @@ Synthesized strictly from 9 `MIT` / `Apache-2.0` security-audited open-source UI
 - **Single-URL Cloud AI Bundle:** [`standalone/ui-design-craft.prompt.md`](standalone/ui-design-craft.prompt.md)
   - Raw URL: `https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/ui-design-craft.prompt.md`
 
-### 6. `b2b-ai-monetization` — B2B AI Monetization, Unit Economics & Product-Pivot Engine
-4-pillar (12-read) B2B AI revenue audit + local/open-weight vs. frontier COGS routing engine adapted from Paul Klay (`@PaulKlayVC`), outputting `KEEP` / `REPRICE` / `LAST-MILE PIVOT` / `BUYER PIVOT` / `KILL` verdicts and 7-day paid validation checklists:
+### 6. `b2b-ai-monetization` — B2B AI Monetization, Unit Economics, YC Survival & Product-Pivot Engine
+4-pillar (12-read) B2B AI revenue audit + local/open-weight vs. frontier COGS routing + 7 YC profitability/survival rules (`Default Alive`, `Fatal Pinch`, `Ramen Profitable`, `5–7%/wk` growth, `Plan B`), outputting `KEEP` / `REPRICE` / `LAST-MILE PIVOT` / `BUYER PIVOT` / `CUT & CHARGE / PLAN B` / `KILL` verdicts and 7-day paid validation checklists:
 - **Agent Skill Directory:** [`skills/b2b-ai-monetization/SKILL.md`](skills/b2b-ai-monetization/SKILL.md) + [`references/`](skills/b2b-ai-monetization/references/)
 - **Single-URL Cloud AI Bundle:** [`standalone/b2b-ai-monetization.prompt.md`](standalone/b2b-ai-monetization.prompt.md)
   - Raw URL: `https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/b2b-ai-monetization.prompt.md`

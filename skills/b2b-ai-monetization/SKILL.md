@@ -2,19 +2,21 @@
 name: b2b-ai-monetization
 description: >-
   B2B AI monetization, unit-economics auditing, last-mile workflow design, retention/renewal
-  analysis, local/open-weight vs. frontier model COGS routing, and surgical product-pivot
-  engine synthesized from Paul Klay's (@PaulKlayVC) 12-read framework and local-AI routing
-  guide. Activate automatically whenever evaluating, pricing, launching, auditing, or pivoting
-  a B2B AI product, SaaS, dev-tool, agent, or pilot (hem İngilizce hem Türkçe: B2B AI ürün
-  denetle, fiyatlandırma, monetization, ürünü pivot et, alıcı bulma, son adım otomasyonu,
-  kredi sonrası kârlılık, AI startup iş modeli, yenileme/churn, yerel model maliyeti).
+  analysis, local/open-weight vs. frontier model COGS routing, Y Combinator survival and
+  profitability discipline (default alive, fatal pinch, ramen profitable, runway, weekly growth,
+  plan B), and surgical product-pivot engine synthesized from Paul Klay's (@PaulKlayVC) 12-read
+  framework, local-AI routing guide, and YC profitability rules (@LoganTGott). Activate
+  automatically whenever evaluating, pricing, launching, auditing, or pivoting a B2B AI product,
+  SaaS, dev-tool, agent, or pilot (hem İngilizce hem Türkçe: B2B AI ürün denetle, fiyatlandırma,
+  monetization, ürünü pivot et, alıcı bulma, son adım otomasyonu, kredi sonrası kârlılık, AI
+  startup iş modeli, yenileme/churn, yerel model maliyeti, default alive, runway, ramen profitable).
 ---
 
 # B2B AI Monetization & Product-Pivot Engine
 
 > *"Nobody pays for raw model intelligence once models commoditize. Companies pay for shelved jobs made affordable, last-mile work that arrives intact, accountability before a deadline, and second sessions that remember the first."*
 
-Do **not** flatter a thin LLM wrapper or vague B2B pitch. Audit the product brutally against the **4 Revenue Pillars (12 diagnostic cards)** + **Pillar 5 (COGS & Model Routing)**, then force a concrete verdict: `KEEP`, `REPRICE`, `LAST-MILE PIVOT`, `BUYER PIVOT`, or `KILL`.
+Do **not** flatter a thin LLM wrapper or vague B2B pitch. Audit the product brutally against the **4 Revenue Pillars (12 diagnostic cards)** + **Pillar 5 (COGS & Model Routing)** + **Pillar 6 (YC Survival & Weekly Growth Discipline)**, then force a concrete verdict: `KEEP`, `REPRICE`, `LAST-MILE PIVOT`, `BUYER PIVOT`, `CUT & CHARGE / PLAN B`, or `KILL`.
 
 Match the user's language (Turkish or English). Keep outputs tight, numbered, and commercially falsifiable. Full card-by-card execution procedures live in [references/12-cards-playbook.md](references/12-cards-playbook.md).
 
@@ -51,6 +53,15 @@ Never overpay for frontier intelligence on routine, context-grounded tasks — a
 3. **10-task blind eval:** Save 10 real accepted `(input, output)` pairs; compare local/cheaper open-weight model blind. `>= 8/10` win/tie = eligible to route cheaply for low-risk work.
 4. **Harness > raw swap:** Don't blindly drop a small model into a frontier prompt (Stanford OpenJarvis pattern: huge initial drop shrinks sharply once tools, memory, and instructions are tuned). Log every human correction as reusable examples; escalate only hard sub-steps to a frontier model after stripping PII.
 
+### Pillar 6 — YC Survival, Runway & Weekly Growth Discipline (`Hayatta Kalma & Büyüme`)
+1. **Default Alive vs. Default Dead:** With constant expenses and current revenue growth, do you reach profitability before cash runs out? Never assume investors will rescue you; raise a safety margin above zero-cash crossover.
+2. **Avoid the Fatal Pinch:** Treat current cash as the last money you will ever raise. If stuck with ~6 months runway and weak growth, treat fundraising probability as `0` → cut, charge, or shut down.
+3. **Get to Ramen Profitable:** Cover basic founder living costs early to remove investor dependency and keep focus on building — without drifting into pure consulting/agency work.
+4. **Don't Hire to Force Growth:** Scaling broken unit economics kills funded startups fastest. Spend and hire *after* retention + PMF, not before.
+5. **Cut & Charge Early:** When burning without growth, immediately slash costs and monetize (`Justin.tv → Twitch` rule). Under **2 months of cash** is often the point of no return.
+6. **Weekly Growth Rate + Unscalable Acquisition:** Track **revenue** (or active users pre-revenue) weekly. Target **5–7%/wk** (`12.6×–33.7×/yr`; `10%/wk` = `142×/yr`). **1%/wk** means PMF is unresolved. Win first users with unscalable hands-on onboarding (Collison install / door-to-door).
+7. **Written Plan B + Exact Switch Date:** Fundraising is only Plan A. Write down survival triggers and the exact calendar date to switch before losing negotiation leverage.
+
 ---
 
 ## Surgical Pivot Playbooks
@@ -63,6 +74,7 @@ When a product fails pillars, prescribe the matching pivot instead of vague "ite
 | Fails **Card 01 / 05 / 09** (no shelved budget, no decision owner, requires canceling incumbent) | `BUYER PIVOT` | Reposition to a **new AI allocation** or **replaced outsource invoice** owned by a specific shift/queue manager who acts directly on the output. Target shelved/backlogged jobs first. |
 | Fails **Card 03 / 07 / 11** (price matches free model; revisions erase margin) | `REPRICE` | Unbundle **draft** vs **verified/deadline-guaranteed deliverable**. Charge separately for direction approval, pre-decision delivery, and scope-change revisions. |
 | Fails **Card 04 / 08 / 12** or **Pillar 5** (burns margin post-credits; low M2 renewal) | `REPRICE` + `ROUTING PIVOT` | Move routine steps to open-weight/local models after 10-task blind eval; cap heavy-account losses; switch one-off jobs to per-job pricing; save user corrections so job #2 takes less effort. |
+| Fails **Pillar 6** (Default Dead, `< 6–12 mo` runway, or `< 2%/wk` growth) | `CUT & CHARGE / PLAN B` | Freeze hiring/burn immediately, treat fundraising probability as `0`, execute written **Plan B** by its fixed switch date, push straight to ramen profitability via unscalable direct sales. |
 | Fails **3+ pillars** with no accessible buyer or repeated pain | `KILL / FREEZE` | Stop building. Archive the code cleanly and redeploy time toward a real, priced buyer bottleneck. |
 
 ---
@@ -71,12 +83,12 @@ When a product fails pillars, prescribe the matching pivot instead of vague "ite
 
 Whenever auditing or pivoting a product/idea, respond with **only these 4 blocks**:
 
-1. **Skor Kartı (`4 Sütun + COGS`):**
-   Compact table (`Sütun | Durum (PASS/WARN/FAIL) | Kritik Kartlar | 1 Satır Kanıt/Açık`).
+1. **Skor Kartı (`4 Sütun + COGS + YC Hayatta Kalma`):**
+   Compact table (`Sütun | Durum (PASS/WARN/FAIL) | Kritik Kartlar / Kural | 1 Satır Kanıt/Açık`).
 2. **Ücretsiz Model Fatura Testi (`Kart 03`):**
    One blunt sentence: *"Müşteri yarın aynı modele bedava erişse faturandaki hangi satırı yine öder?"* — name the exact surviving value (or expose that none exists).
-3. **Karar ve Somut Pivot Spesifikasyonu (`KEEP` / `REPRICE` / `LAST-MILE PIVOT` / `BUYER PIVOT` / `KILL`):**
-   State the verdict + concrete delta across: **Hedef Alıcı / Bütçe**, **Teslim Edilen Son Çıktı (Kanıt)**, **Fiyatlama Birimi**, **2. Oturum Kancası**, and **Model Yönlendirmesi (Yerel/Açık vs Frontier)**.
+3. **Karar ve Somut Pivot Spesifikasyonu (`KEEP` / `REPRICE` / `LAST-MILE PIVOT` / `BUYER PIVOT` / `CUT & CHARGE / PLAN B` / `KILL`):**
+   State the verdict + concrete delta across: **Hedef Alıcı / Bütçe**, **Teslim Edilen Son Çıktı (Kanıt)**, **Fiyatlama Birimi**, **2. Oturum Kancası**, **Model Yönlendirmesi (Yerel/Açık vs Frontier)**, and **Runway / Haftalık Büyüme Hedefi (`%5–7/hafta`, B Planı tarihi)**.
 4. **7 Günlük Ücretli Doğrulama Kontrol Listesi (3 *Bugün Başla* Adımı):**
    Three zero-fluff customer/data experiments from the cards (e.g., collect 1 rejected brief, record 1 post-answer screen handoff, recalculate 1 heavy account at full non-credit rate).
 
