@@ -24,6 +24,12 @@ End-to-end indie game workflow integrating 20 vetted free game-dev resources wit
 - **Single-URL Cloud AI Bundle:** [`standalone/game-dev-free-stack.prompt.md`](standalone/game-dev-free-stack.prompt.md)
   - Raw URL: `https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/game-dev-free-stack.prompt.md`
 
+### 4. `x-tweet-hooks` — Selective X/Twitter Viral Psychology + Builder Credibility
+5 viral engagement triggers (comforting delusion/coping reframe, sneaky repost-brag, bad habit → intelligence reframe, moral villain/common enemy, insider framing) applied selectively with a proof-of-work balance guardrail:
+- **Agent Skill Directory:** [`skills/x-tweet-hooks/SKILL.md`](skills/x-tweet-hooks/SKILL.md) + [`references/`](skills/x-tweet-hooks/references/)
+- **Single-URL Cloud AI Bundle:** [`standalone/x-tweet-hooks.prompt.md`](standalone/x-tweet-hooks.prompt.md)
+  - Raw URL: `https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/x-tweet-hooks.prompt.md`
+
 ---
 
 ## Quick Usage Across Any AI Platform
@@ -32,7 +38,7 @@ End-to-end indie game workflow integrating 20 vetted free game-dev resources wit
 ```text
 Fetch and apply this skill from https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/high-agency.prompt.md to my situation:
 ```
-*(Replace `high-agency.prompt.md` with `seo-stack-2026.prompt.md` or `game-dev-free-stack.prompt.md` as needed.)*
+*(Replace `high-agency.prompt.md` with `seo-stack-2026.prompt.md`, `game-dev-free-stack.prompt.md`, or `x-tweet-hooks.prompt.md` as needed.)*
 
 ### B. Google Antigravity, Claude Code, OpenAI Codex & Cursor (Local Auto-Trigger)
 ```bash
