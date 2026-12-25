@@ -42,6 +42,12 @@ Synthesized strictly from 9 `MIT` / `Apache-2.0` security-audited open-source UI
 - **Single-URL Cloud AI Bundle:** [`standalone/b2b-ai-monetization.prompt.md`](standalone/b2b-ai-monetization.prompt.md)
   - Raw URL: `https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/b2b-ai-monetization.prompt.md`
 
+### 7. `x-niche-network` — Niche Builder Networking, Proof-of-Work & Warm DM Engine
+Human-only, zero-bot X/Twitter niche networking skill (complementing `x-tweet-hooks`): mutual-graph hygiene, 5 Proof-of-Work post formats, private X List (`1K–30K` peers + founders), 4 non-sycophantic technical reply archetypes, 3-sentence value-first warm DMs, and a 20-min/day cadence:
+- **Agent Skill Directory:** [`skills/x-niche-network/SKILL.md`](skills/x-niche-network/SKILL.md) + [`references/`](skills/x-niche-network/references/)
+- **Single-URL Cloud AI Bundle:** [`standalone/x-niche-network.prompt.md`](standalone/x-niche-network.prompt.md)
+  - Raw URL: `https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/x-niche-network.prompt.md`
+
 ---
 
 ## Quick Usage Across Any AI Platform
@@ -50,7 +56,7 @@ Synthesized strictly from 9 `MIT` / `Apache-2.0` security-audited open-source UI
 ```text
 Fetch and apply this skill from https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/high-agency.prompt.md to my situation:
 ```
-*(Replace `high-agency.prompt.md` with `seo-stack-2026.prompt.md`, `game-dev-free-stack.prompt.md`, `x-tweet-hooks.prompt.md`, `ui-design-craft.prompt.md`, or `b2b-ai-monetization.prompt.md` as needed.)*
+*(Replace `high-agency.prompt.md` with `seo-stack-2026.prompt.md`, `game-dev-free-stack.prompt.md`, `x-tweet-hooks.prompt.md`, `ui-design-craft.prompt.md`, `b2b-ai-monetization.prompt.md`, or `x-niche-network.prompt.md` as needed.)*
 
 ### B. Google Antigravity, Claude Code, OpenAI Codex & Cursor (Local Auto-Trigger)
 ```bash
