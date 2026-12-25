@@ -30,6 +30,12 @@ End-to-end indie game workflow integrating 20 vetted free game-dev resources wit
 - **Single-URL Cloud AI Bundle:** [`standalone/x-tweet-hooks.prompt.md`](standalone/x-tweet-hooks.prompt.md)
   - Raw URL: `https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/x-tweet-hooks.prompt.md`
 
+### 5. `ui-design-craft` — Unified Anti-Slop UI/UX, Motion & Review Skill (Audited, Zero-Script)
+Synthesized strictly from 9 `MIT` / `Apache-2.0` security-audited open-source UI skills (`affectui` free patterns, `impeccable`, `ui-ux-pro-max`, `taste-skill`, `no-slop-ui`, `anthropics/frontend-design`, `no-slop-design`, `hallmark`, `emilkowalski/skills`) — zero third-party scripts, zero paid tiers:
+- **Agent Skill Directory:** [`skills/ui-design-craft/SKILL.md`](skills/ui-design-craft/SKILL.md) + [`references/`](skills/ui-design-craft/references/)
+- **Single-URL Cloud AI Bundle:** [`standalone/ui-design-craft.prompt.md`](standalone/ui-design-craft.prompt.md)
+  - Raw URL: `https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/ui-design-craft.prompt.md`
+
 ---
 
 ## Quick Usage Across Any AI Platform
@@ -38,7 +44,7 @@ End-to-end indie game workflow integrating 20 vetted free game-dev resources wit
 ```text
 Fetch and apply this skill from https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/high-agency.prompt.md to my situation:
 ```
-*(Replace `high-agency.prompt.md` with `seo-stack-2026.prompt.md`, `game-dev-free-stack.prompt.md`, or `x-tweet-hooks.prompt.md` as needed.)*
+*(Replace `high-agency.prompt.md` with `seo-stack-2026.prompt.md`, `game-dev-free-stack.prompt.md`, `x-tweet-hooks.prompt.md`, or `ui-design-craft.prompt.md` as needed.)*
 
 ### B. Google Antigravity, Claude Code, OpenAI Codex & Cursor (Local Auto-Trigger)
 ```bash
