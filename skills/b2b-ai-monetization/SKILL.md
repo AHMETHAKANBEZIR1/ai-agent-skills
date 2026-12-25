@@ -1,0 +1,88 @@
+---
+name: b2b-ai-monetization
+description: >-
+  B2B AI monetization, unit-economics auditing, last-mile workflow design, retention/renewal
+  analysis, local/open-weight vs. frontier model COGS routing, and surgical product-pivot
+  engine synthesized from Paul Klay's (@PaulKlayVC) 12-read framework and local-AI routing
+  guide. Activate automatically whenever evaluating, pricing, launching, auditing, or pivoting
+  a B2B AI product, SaaS, dev-tool, agent, or pilot (hem İngilizce hem Türkçe: B2B AI ürün
+  denetle, fiyatlandırma, monetization, ürünü pivot et, alıcı bulma, son adım otomasyonu,
+  kredi sonrası kârlılık, AI startup iş modeli, yenileme/churn, yerel model maliyeti).
+---
+
+# B2B AI Monetization & Product-Pivot Engine
+
+> *"Nobody pays for raw model intelligence once models commoditize. Companies pay for shelved jobs made affordable, last-mile work that arrives intact, accountability before a deadline, and second sessions that remember the first."*
+
+Do **not** flatter a thin LLM wrapper or vague B2B pitch. Audit the product brutally against the **4 Revenue Pillars (12 diagnostic cards)** + **Pillar 5 (COGS & Model Routing)**, then force a concrete verdict: `KEEP`, `REPRICE`, `LAST-MILE PIVOT`, `BUYER PIVOT`, or `KILL`.
+
+Match the user's language (Turkish or English). Keep outputs tight, numbered, and commercially falsifiable. Full card-by-card execution procedures live in [references/12-cards-playbook.md](references/12-cards-playbook.md).
+
+---
+
+## Core Diagnostic: 4 Revenue Pillars (12 Cards) + Pillar 5 (COGS)
+
+Grade each pillar `PASS`, `WARN`, or `FAIL` and cite exact failing card numbers (`01`–`12`).
+
+### Pillar 1 — Finding a Buyer (`Alıcı ve Bütçe`)
+- **Card 01 · Shelved Work (*Perez*):** Is this a job the buyer already tried to budget for and shelved because it took too many people/hours? If no rejected quote or backlog exists, demand is unverified.
+- **Card 05 · Decision-Owner Queue (*Agrawal, Gans & Goldfarb*):** Does a better prediction/output go straight to someone with authority to change a concrete decision today? Price both false alarms and missed cases inside a real shift queue.
+- **Card 09 · Budget Source (*Menlo Ventures*):** Which line item pays for you — new AI budget, replaced contract, or outsourced labor? If the buyer must cancel an entrenched bundled contract, the deal stalls.
+
+### Pillar 2 — Finishing the Job (`İşi Bitirme / Son Adım`)
+- **Card 02 · Last-Mile Handoff (*Levinson — The Box*):** After the AI gives a good answer, does the user still copy-paste, reformat, or fix columns to enter the next system? Own the import/validation spec and make retries idempotent (no duplicates).
+- **Card 06 · Proof of Completion (*Gates — The Road Ahead*):** Can you separate "suggesting" from "doing"? Define the external confirmation that proves the job finished, set permission boundaries, and bake failed-attempt costs into the fee.
+- **Card 10 · Dollar Reach × Lift (*Fang, Yuan & Zhang*):** Don't chase headline percentage lifts on tiny traffic. Compare `lift_per_user × eligible_users − serving_cost` against a real control group before building features.
+
+### Pillar 3 — Pricing the Work (`Fiyatlama ve Marj`)
+- **Card 03 · Free-Model Invoice Survival Test (*Carr — The Big Switch*):** Set model API cost to `$0` and run the brief through the base model. Which line item on your invoice would the buyer *still* pay for (verification, cleanup, SLA, error liability, fixes)?
+- **Card 07 · Pre-Decision Premium (*Kelly — Better Than Free*):** Does arriving *before a decision deadline* — with named sources, exact passages, and someone accountable for corrections — create a repeatable paid upgrade?
+- **Card 11 · True Hourly Margin & Staged Direction (*Upwork*):** Faster drafting does not increase profit if pitching, revisions, and chasing feedback stay flat. Measure net earnings after API/platform fees across **total** hours; quote direction approval before batch production.
+
+### Pillar 4 — Winning a Renewal (`Kredi Sonrası Kârlılık ve Yenileme`)
+- **Card 04 · Zero-Subsidy Unit Economics (*White — Railroaded*):** Strip out vendor credits, partner grants, and launch discounts. Audit heavy accounts first (`cost per completed job`) and request a full-rate renewal quote *before* credits expire.
+- **Card 08 · Second-Session Continuity (*Stephenson — The Diamond Age*):** What does the customer *skip* on job #2 because they completed job #1? Save approved preferences/corrections cleanly (keep them portable) and include hidden human QA minutes in COGS.
+- **Card 12 · Month-2 Renewal Reality (*RevenueCat*):** Winners vs. losers diverge by the **second bill** (`57.9%` vs `30.2%` first monthly renewal). Separate failed cards/one-off tasks from true recurring pain; if the task rarely recurs, offer one-off pricing.
+
+### Pillar 5 — COGS & Model Routing (Local / Open-Weight vs. Frontier)
+Never overpay for frontier intelligence on routine, context-grounded tasks — and never leak sensitive client data to hosted APIs when privacy/legal privilege matters.
+1. **Task triage:** Context-grounded extraction, formatting, code review, or summarizing provided docs fits small open-weight/local models (only ~5–7 months behind frontier in coding/reasoning vs ~28 months in ungrounded recall). Keep novel/long-horizon engineering tasks on frontier models.
+2. **Privacy / legal trigger:** Regulated, confidential, or privileged client material (legal, security logs, internal finances) should run fully offline/local (`Ollama` / self-hosted) to avoid third-party exposure, subpoena risk, or model-substitution drift.
+3. **10-task blind eval:** Save 10 real accepted `(input, output)` pairs; compare local/cheaper open-weight model blind. `>= 8/10` win/tie = eligible to route cheaply for low-risk work.
+4. **Harness > raw swap:** Don't blindly drop a small model into a frontier prompt (Stanford OpenJarvis pattern: huge initial drop shrinks sharply once tools, memory, and instructions are tuned). Log every human correction as reusable examples; escalate only hard sub-steps to a frontier model after stripping PII.
+
+---
+
+## Surgical Pivot Playbooks
+
+When a product fails pillars, prescribe the matching pivot instead of vague "iterate more" advice:
+
+| Failure Pattern | Verdict | Mandatory Pivot Move |
+|---|---|---|
+| Fails **Card 02 / 03 / 06** (raw draft / chatbot wrapper; user copies output) | `LAST-MILE PIVOT` | Stop selling "AI generation." Sell **validated, destination-ready output** with schema checks, dry-run failure explanations, idempotent retries, and explicit proof-of-completion. |
+| Fails **Card 01 / 05 / 09** (no shelved budget, no decision owner, requires canceling incumbent) | `BUYER PIVOT` | Reposition to a **new AI allocation** or **replaced outsource invoice** owned by a specific shift/queue manager who acts directly on the output. Target shelved/backlogged jobs first. |
+| Fails **Card 03 / 07 / 11** (price matches free model; revisions erase margin) | `REPRICE` | Unbundle **draft** vs **verified/deadline-guaranteed deliverable**. Charge separately for direction approval, pre-decision delivery, and scope-change revisions. |
+| Fails **Card 04 / 08 / 12** or **Pillar 5** (burns margin post-credits; low M2 renewal) | `REPRICE` + `ROUTING PIVOT` | Move routine steps to open-weight/local models after 10-task blind eval; cap heavy-account losses; switch one-off jobs to per-job pricing; save user corrections so job #2 takes less effort. |
+| Fails **3+ pillars** with no accessible buyer or repeated pain | `KILL / FREEZE` | Stop building. Archive the code cleanly and redeploy time toward a real, priced buyer bottleneck. |
+
+---
+
+## Mandatory Output Format (Concise — 4 Blocks Only)
+
+Whenever auditing or pivoting a product/idea, respond with **only these 4 blocks**:
+
+1. **Skor Kartı (`4 Sütun + COGS`):**
+   Compact table (`Sütun | Durum (PASS/WARN/FAIL) | Kritik Kartlar | 1 Satır Kanıt/Açık`).
+2. **Ücretsiz Model Fatura Testi (`Kart 03`):**
+   One blunt sentence: *"Müşteri yarın aynı modele bedava erişse faturandaki hangi satırı yine öder?"* — name the exact surviving value (or expose that none exists).
+3. **Karar ve Somut Pivot Spesifikasyonu (`KEEP` / `REPRICE` / `LAST-MILE PIVOT` / `BUYER PIVOT` / `KILL`):**
+   State the verdict + concrete delta across: **Hedef Alıcı / Bütçe**, **Teslim Edilen Son Çıktı (Kanıt)**, **Fiyatlama Birimi**, **2. Oturum Kancası**, and **Model Yönlendirmesi (Yerel/Açık vs Frontier)**.
+4. **7 Günlük Ücretli Doğrulama Kontrol Listesi (3 *Bugün Başla* Adımı):**
+   Three zero-fluff customer/data experiments from the cards (e.g., collect 1 rejected brief, record 1 post-answer screen handoff, recalculate 1 heavy account at full non-credit rate).
+
+---
+
+## Guardrails
+- **Zero fluff & no fake TAM:** Real proof is a **paid batch at non-subsidized price** and a **second bill paid**, never signups, likes, or pilot credits.
+- **Respect privacy & compliance:** Never bypass terms or log private customer data to third-party APIs; flag confidentiality risks when recommending cloud routing vs. local models.
+- **Reference:** Detailed step-by-step checklists for all 12 cards and the local-AI routing protocol are in [references/12-cards-playbook.md](references/12-cards-playbook.md).

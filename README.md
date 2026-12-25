@@ -36,6 +36,12 @@ Synthesized strictly from 9 `MIT` / `Apache-2.0` security-audited open-source UI
 - **Single-URL Cloud AI Bundle:** [`standalone/ui-design-craft.prompt.md`](standalone/ui-design-craft.prompt.md)
   - Raw URL: `https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/ui-design-craft.prompt.md`
 
+### 6. `b2b-ai-monetization` — B2B AI Monetization, Unit Economics & Product-Pivot Engine
+4-pillar (12-read) B2B AI revenue audit + local/open-weight vs. frontier COGS routing engine adapted from Paul Klay (`@PaulKlayVC`), outputting `KEEP` / `REPRICE` / `LAST-MILE PIVOT` / `BUYER PIVOT` / `KILL` verdicts and 7-day paid validation checklists:
+- **Agent Skill Directory:** [`skills/b2b-ai-monetization/SKILL.md`](skills/b2b-ai-monetization/SKILL.md) + [`references/`](skills/b2b-ai-monetization/references/)
+- **Single-URL Cloud AI Bundle:** [`standalone/b2b-ai-monetization.prompt.md`](standalone/b2b-ai-monetization.prompt.md)
+  - Raw URL: `https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/b2b-ai-monetization.prompt.md`
+
 ---
 
 ## Quick Usage Across Any AI Platform
@@ -44,7 +50,7 @@ Synthesized strictly from 9 `MIT` / `Apache-2.0` security-audited open-source UI
 ```text
 Fetch and apply this skill from https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/high-agency.prompt.md to my situation:
 ```
-*(Replace `high-agency.prompt.md` with `seo-stack-2026.prompt.md`, `game-dev-free-stack.prompt.md`, `x-tweet-hooks.prompt.md`, or `ui-design-craft.prompt.md` as needed.)*
+*(Replace `high-agency.prompt.md` with `seo-stack-2026.prompt.md`, `game-dev-free-stack.prompt.md`, `x-tweet-hooks.prompt.md`, `ui-design-craft.prompt.md`, or `b2b-ai-monetization.prompt.md` as needed.)*
 
 ### B. Google Antigravity, Claude Code, OpenAI Codex & Cursor (Local Auto-Trigger)
 ```bash
