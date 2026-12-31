@@ -72,6 +72,14 @@ Write observable contracts and independently verify agent-built software with tr
 - **Standalone prompt:** [Open or copy the prompt](standalone/outcome-engineering.prompt.md) for ChatGPT, Claude, Gemini, or Perplexity.
 
 
+### 11. `ai-assisted-engineer` — AI-Assisted Engineering Practice
+
+Build technical breadth through an end-to-end project, bounded AI roles, and evidence of your own learning.
+
+- **Agent skill:** [SKILL.md](skills/ai-assisted-engineer/SKILL.md) and [workbook](skills/ai-assisted-engineer/references/practice-workbook.md)
+- **Standalone prompt:** [Open or copy the prompt](standalone/ai-assisted-engineer.prompt.md) for ChatGPT, Claude, Gemini, or Perplexity.
+
+
 ---
 
 ## Quick Usage Across Any AI Platform
