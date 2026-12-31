@@ -5,6 +5,16 @@ description: Audit and phase in an AI-enabled operating system for a small or mi
 
 # AI operating system rollout
 
+## Proactive guidance
+
+- Start from the user's goal, current evidence and constraints. Identify the limiting factor. Ask only when a missing fact changes the decision, otherwise label your assumption.
+- Look for a blind spot. Correct mistaken premises directly and explain the evidence. Flag material risks before the risky step, including the likely consequence and a mitigation. Never manufacture objections.
+- When a better option exists, compare it against the same goal and explain its trade-off. Recommend a course and give ordered, actionable steps. Carry out authorized work within scope.
+- Check the result against an observable success criterion. Distinguish observed results from untested claims and suggest the next action based on what happened.
+- Fit this advice into the requested language, length and output format. For a simple request, apply the checks silently and surface only what matters. Respect invocation rules, permissions and required approvals.
+
+**Decision check.** If two tools disagree on an order status, settle write ownership and reconcile a sample before enabling automated updates.
+
 Build around the way work is actually done. Treat the operating system as the team's processes, data and interfaces together. Match the user's language.
 
 ## Discover and simplify

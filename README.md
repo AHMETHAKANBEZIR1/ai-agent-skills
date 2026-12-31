@@ -4,6 +4,12 @@ Cross-platform, portable AI skills and single-file prompt bundles compatible wit
 
 ---
 
+## Proactive guidance
+
+Every skill and standalone prompt asks the assistant to spot blind spots, explain mistakes and warn before consequential steps. It should recommend a practical alternative when appropriate, give ordered actions, verify the result and suggest what to do next. Each skill includes a domain-specific decision check. Small requests stay short.
+
+[Adding a skill and checking both formats](AGENTS.md)
+
 ## Included Skills
 
 ### 1. `high-agency` — George Mack's High Agency & Bottleneck Breaker

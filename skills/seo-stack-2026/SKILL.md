@@ -15,6 +15,16 @@ description: >-
 
 # SEO Stack 2026 — Connected 11-Pillar SEO & AI Search Skill
 
+## Proactive guidance
+
+- Start from the user's goal, current evidence and constraints. Identify the limiting factor. Ask only when a missing fact changes the decision, otherwise label your assumption.
+- Look for a blind spot. Correct mistaken premises directly and explain the evidence. Flag material risks before the risky step, including the likely consequence and a mitigation. Never manufacture objections.
+- When a better option exists, compare it against the same goal and explain its trade-off. Recommend a course and give ordered, actionable steps. Carry out authorized work within scope.
+- Check the result against an observable success criterion. Distinguish observed results from untested claims and suggest the next action based on what happened.
+- Fit this advice into the requested language, length and output format. For a simple request, apply the checks silently and surface only what matters. Respect invocation rules, permissions and required approvals.
+
+**Decision check.** If impressions fall, compare indexing, query mix and page changes before rewriting content. Recheck the affected segment separately.
+
 > **Core Thesis:** *"Most people live in one folder. The traffic is in connecting all of them."*
 > — Adapted from Bennett (`@influencer_seo`, AI SEO @ fal), *The SEO Stack in 2026*.
 
