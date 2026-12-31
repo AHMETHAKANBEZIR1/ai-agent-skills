@@ -56,6 +56,14 @@ Turn product evidence into a focused message, choose among founder, team, niche 
 - **Standalone prompt:** [Open or copy the full prompt](standalone/founder-led-distribution.prompt.md) for ChatGPT, Claude, Gemini, or Perplexity.
   - Raw URL: `https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/founder-led-distribution.prompt.md`
 
+### 9. `ai-operating-system-rollout` — AI Operating System Rollout
+
+Map real workflows, clarify data authority, pilot a department, then introduce governed automation.
+
+- **Agent skill:** [SKILL.md](skills/ai-operating-system-rollout/SKILL.md) and [workbook](skills/ai-operating-system-rollout/references/rollout-workbook.md)
+- **Standalone prompt:** [Open or copy the prompt](standalone/ai-operating-system-rollout.prompt.md) for ChatGPT, Claude, Gemini, or Perplexity.
+
+
 ---
 
 ## Quick Usage Across Any AI Platform
