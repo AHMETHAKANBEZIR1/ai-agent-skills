@@ -64,6 +64,14 @@ Map real workflows, clarify data authority, pilot a department, then introduce g
 - **Standalone prompt:** [Open or copy the prompt](standalone/ai-operating-system-rollout.prompt.md) for ChatGPT, Claude, Gemini, or Perplexity.
 
 
+### 10. `outcome-engineering` — Outcome Engineering
+
+Write observable contracts and independently verify agent-built software with traceable release evidence.
+
+- **Agent skill:** [SKILL.md](skills/outcome-engineering/SKILL.md) and [workbook](skills/outcome-engineering/references/verification-workbook.md)
+- **Standalone prompt:** [Open or copy the prompt](standalone/outcome-engineering.prompt.md) for ChatGPT, Claude, Gemini, or Perplexity.
+
+
 ---
 
 ## Quick Usage Across Any AI Platform
