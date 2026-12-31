@@ -48,6 +48,14 @@ Human-only, zero-bot X/Twitter niche networking skill (complementing `x-tweet-ho
 - **Single-URL Cloud AI Bundle:** [`standalone/x-niche-network.prompt.md`](standalone/x-niche-network.prompt.md)
   - Raw URL: `https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/x-niche-network.prompt.md`
 
+### 8. `founder-led-distribution` — Founder Content and Product Launches
+
+Turn product evidence into a focused message, choose among founder, team, niche publication, and creator channels, and coordinate a launch with measurable next actions. Works for a solo founder or a larger team.
+
+- **Agent skill:** [SKILL.md](skills/founder-led-distribution/SKILL.md) and [campaign workbook](skills/founder-led-distribution/references/campaign-workbook.md)
+- **Standalone prompt:** [Open or copy the full prompt](standalone/founder-led-distribution.prompt.md) for ChatGPT, Claude, Gemini, or Perplexity.
+  - Raw URL: `https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/founder-led-distribution.prompt.md`
+
 ---
 
 ## Quick Usage Across Any AI Platform
@@ -56,7 +64,7 @@ Human-only, zero-bot X/Twitter niche networking skill (complementing `x-tweet-ho
 ```text
 Fetch and apply this skill from https://raw.githubusercontent.com/AHMETHAKANBEZIR1/ai-agent-skills/main/standalone/high-agency.prompt.md to my situation:
 ```
-*(Replace `high-agency.prompt.md` with `seo-stack-2026.prompt.md`, `game-dev-free-stack.prompt.md`, `x-tweet-hooks.prompt.md`, `ui-design-craft.prompt.md`, `b2b-ai-monetization.prompt.md`, or `x-niche-network.prompt.md` as needed.)*
+*(Replace `high-agency.prompt.md` with `seo-stack-2026.prompt.md`, `game-dev-free-stack.prompt.md`, `x-tweet-hooks.prompt.md`, `ui-design-craft.prompt.md`, `b2b-ai-monetization.prompt.md`, `x-niche-network.prompt.md`, or `founder-led-distribution.prompt.md` as needed. You can also paste the standalone prompt into a chat directly.)*
 
 ### B. Google Antigravity, Claude Code, OpenAI Codex & Cursor (Local Auto-Trigger)
 ```bash
